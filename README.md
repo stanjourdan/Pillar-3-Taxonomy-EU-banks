@@ -7,7 +7,7 @@ This dataset contains a restricted selection of bank-level ESG disclosure data e
 ## Data Scope
 Sample: 47 systemically significant banks directly supervised by the ECB's Single Supervisory Mechanism (SSM), representing ~70% of EU banking assets.   Pillar 3 Templates Used: Table 1 (Banking book climate change mitigation) for NACE breakdown corporate exposures and Table 7 (Mitigation actions) for exposures to households (renovation loans, auto loans, mortgages). 
 
-The complete set of source files is available under a ZIP file in the Github or Zenodo repository.
+The complete set of source files is available under a ZIP file in the Zenodo repository: https://zenodo.org/doi/10.5281/zenodo.20070646
 
 ## Period covered
 
