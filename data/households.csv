@@ -1,0 +1,424 @@
+Bank name,Period,Asset_class,Gross_carrying,Taxonomy_Eligible,Taxonomy_Aligned
+ABN AMRO,2024_Q2,Car loans,255,255,0
+ABN AMRO,2024_Q2,Mortgages,154839,154839,30578
+ABN AMRO,2024_Q2,Renovation loans,543,543,0
+ABN AMRO,2024_Q4,Mortgages,157536,157536,35282
+ABN AMRO,2024_Q4,Renovation loans,568,568,0
+ABN AMRO,2024_Q4,Car loans,273,273,0
+ABN AMRO,2023_Q4,Mortgages,152434,152434,30954
+ABN AMRO,2023_Q4,Renovation loans,556,556,0
+ABN AMRO,2023_Q4,Car loans,252,252,0
+AIB,2024_Q2,Car loans,1037,1037,0
+AIB,2024_Q2,Mortgages,34515,34380,5514
+AIB,2024_Q2,Renovation loans,0,0,0
+AIB,2024_Q4,Mortgages,36369,36331,4132
+AIB,2024_Q4,Renovation loans,4,4,
+AIB,2024_Q4,Car loans,827,827,
+AIB,2023_Q4,Mortgages,33992,33992,5487
+AIB,2023_Q4,Renovation loans,0,0,0
+AIB,2023_Q4,Car loans,711,711,0
+AlphaBank,2024_Q2,Car loans,82,82,0
+AlphaBank,2024_Q2,Mortgages,7083,7083,0
+AlphaBank,2024_Q2,Renovation loans,547,547,0
+AlphaBank,2024_Q4,Mortgages,6184,6184,0
+AlphaBank,2024_Q4,Renovation loans,501,501,0
+AlphaBank,2024_Q4,Car loans,92,92,0
+AlphaBank,2023_Q4,Mortgages,6684,6684,0
+AlphaBank,2023_Q4,Renovation loans,650,650,0
+AlphaBank,2023_Q4,Car loans,74,74,0
+Banco BPM,2024_Q2,Car loans,190,190,0
+Banco BPM,2024_Q2,Mortgages,27370,27370,2206
+Banco BPM,2024_Q2,Renovation loans,34,34,0
+Banco BPM,2024_Q4,Mortgages,27288,27288,2556
+Banco BPM,2024_Q4,Renovation loans,36,36,0
+Banco BPM,2024_Q4,Car loans,129,129,0
+Banco BPM,2023_Q4,Mortgages,27766,27766,2157
+Banco BPM,2023_Q4,Renovation loans,77,77,0
+Banco BPM,2023_Q4,Car loans,264,264,0
+Banco Comercial,2024_Q2,Car loans,28,28,0
+Banco Comercial,2024_Q2,Mortgages,26411,15937,1982
+Banco Comercial,2024_Q2,Renovation loans,0,0,0
+Banco Comercial,2024_Q4,Mortgages,27339,16444,2280
+Banco Comercial,2024_Q4,Renovation loans,0,0,0
+Banco Comercial,2024_Q4,Car loans,27,27,0
+Banco Comercial,2023_Q4,Mortgages,,,0
+Banco Comercial,2023_Q4,Renovation loans,,,0
+Banco Comercial,2023_Q4,Car loans,,,0
+Banco Sabadell,2024_Q2,Car loans,1959,1959,0
+Banco Sabadell,2024_Q2,Mortgages,76870,76870,7349
+Banco Sabadell,2024_Q2,Renovation loans,1261,1261,0
+Banco Sabadell,2024_Q4,Mortgages,78458,78458,"6,89"
+Banco Sabadell,2024_Q4,Renovation loans,1212,1212,0
+Banco Sabadell,2024_Q4,Car loans,2172,2172,41
+Banco Sabadell,2023_Q4,Mortgages,75576,75576,6647
+Banco Sabadell,2023_Q4,Renovation loans,1316,1316,1
+Banco Sabadell,2023_Q4,Car loans,1825,382,0
+Bank of Ireland,2024_Q2,Car loans,3226,84,0
+Bank of Ireland,2024_Q2,Mortgages,49053,49053,2648
+Bank of Ireland,2024_Q2,Renovation loans,0,0,0
+Bank of Ireland,2024_Q4,Mortgages,50676,50676,3685
+Bank of Ireland,2024_Q4,Renovation loans,0,0,0
+Bank of Ireland,2024_Q4,Car loans,3462,184,0
+Bank of Ireland,2023_Q4,Mortgages,47508,47508,2245
+Bank of Ireland,2023_Q4,Renovation loans,0,0,0
+Bank of Ireland,2023_Q4,Car loans,2547,50,0
+Bankinter,2024_Q2,Car loans,350,350,0
+Bankinter,2024_Q2,Mortgages,32111,32111,888
+Bankinter,2024_Q2,Renovation loans,866,866,0
+Bankinter,2024_Q4,Mortgages,33933,33933,837
+Bankinter,2024_Q4,Renovation loans,713,713,0
+Bankinter,2024_Q4,Car loans,366,366,0
+Bankinter,2023_Q4,Mortgages,31486,31486,817
+Bankinter,2023_Q4,Renovation loans,806,806,0
+Bankinter,2023_Q4,Car loans,143,143,0
+Banque Postale,2024_Q2,Car loans,3434,2182,0
+Banque Postale,2024_Q2,Mortgages,77402,77402,8502
+Banque Postale,2024_Q2,Renovation loans,2810,1785,0
+Banque Postale,2024_Q4,Mortgages,75285,75285,8900
+Banque Postale,2024_Q4,Renovation loans,3215,1278,4
+Banque Postale,2024_Q4,Car loans,4510,1792,4
+Banque Postale,2023_Q4,Mortgages,75237,75237,8832
+Banque Postale,2023_Q4,Renovation loans,2995,2546,0
+Banque Postale,2023_Q4,Car loans,3070,2543,0
+Barclays,2024_Q2,Car loans,0,0,0
+Barclays,2024_Q2,Mortgages,319,319,0
+Barclays,2024_Q2,Renovation loans,0,0,0
+Barclays,2024_Q4,Mortgages,315,315,0
+Barclays,2024_Q4,Renovation loans,0,0,0
+Barclays,2024_Q4,Car loans,0,0,0
+Barclays,2023_Q4,Mortgages,3989,0,0
+Barclays,2023_Q4,Renovation loans,0,0,0
+Barclays,2023_Q4,Car loans,0,0,0
+Bayerische Landesbank,2024_Q2,Car loans,63,63,0
+Bayerische Landesbank,2024_Q2,Mortgages,20394,16879,216
+Bayerische Landesbank,2024_Q2,Renovation loans,147,147,36
+Bayerische Landesbank,2024_Q4,Mortgages,21626,18199,421
+Bayerische Landesbank,2024_Q4,Renovation loans,186,186,8
+Bayerische Landesbank,2024_Q4,Car loans,195,195,0
+Bayerische Landesbank,2023_Q4,Mortgages,19385,16138,0
+Bayerische Landesbank,2023_Q4,Renovation loans,334,334,0
+Bayerische Landesbank,2023_Q4,Car loans,108,108,0
+BBVA,2024_Q2,Car loans,9270,9270,0
+BBVA,2024_Q2,Mortgages,97148,97148,883
+BBVA,2024_Q2,Renovation loans,4746,4746,0
+BBVA,2024_Q4,Mortgages,97034,97034,1088
+BBVA,2024_Q4,Renovation loans,4418,4418,0
+BBVA,2024_Q4,Car loans,9675,9675,18
+BBVA,2023_Q4,Mortgages,96226,96226,690
+BBVA,2023_Q4,Renovation loans,4478,4478,0
+BBVA,2023_Q4,Car loans,9024,9024,0
+Belfius,2024_Q2,Car loans,1019,0,0
+Belfius,2024_Q2,Mortgages,41678,41678,0
+Belfius,2024_Q2,Renovation loans,328,0,0
+Belfius,2024_Q4,Mortgages,42805,42805,0
+Belfius,2024_Q4,Renovation loans,326,,0
+Belfius,2024_Q4,Car loans,1029,423,0
+Belfius,2023_Q4,Mortgages,41235,0,0
+Belfius,2023_Q4,Renovation loans,323,0,0
+Belfius,2023_Q4,Car loans,961,0,0
+BNP,2024_Q2,Car loans,18219,18219,
+BNP,2024_Q2,Mortgages,198264,198264,
+BNP,2024_Q2,Renovation loans,13486,13486,0
+BNP,2024_Q4,Mortgages,207123,207123,17444
+BNP,2024_Q4,Renovation loans,4942,4942,0
+BNP,2024_Q4,Car loans,19792,19792,0
+BNP,2023_Q4,Mortgages,198264,198264,0
+BNP,2023_Q4,Renovation loans,13486,13486,0
+BNP,2023_Q4,Car loans,18219,18219,0
+BPCE,2024_Q2,Car loans,5918,4550,0
+BPCE,2024_Q2,Mortgages,354382,354382,37344
+BPCE,2024_Q2,Renovation loans,980,980,0
+BPCE,2024_Q4,Mortgages,355211,355211,38122
+BPCE,2024_Q4,Renovation loans,1189,1189,0
+BPCE,2024_Q4,Car loans,6365,5309,0
+BPCE,2023_Q4,Mortgages,362149,362149,36951
+BPCE,2023_Q4,Renovation loans,918,918,0
+BPCE,2023_Q4,Car loans,6242,4192,0
+BPER,2024_Q2,Car loans,14,14,0
+BPER,2024_Q2,Mortgages,32381,32381,1598
+BPER,2024_Q2,Renovation loans,1331,1331,0
+BPER,2024_Q4,Mortgages,33707,33707,2294
+BPER,2024_Q4,Renovation loans,1387,1387,0
+BPER,2024_Q4,Car loans,15,15,0
+BPER,2023_Q4,Mortgages,31316,31316,1374
+BPER,2023_Q4,Renovation loans,1353,1353,0
+BPER,2023_Q4,Car loans,15,15,0
+BPI France,2024_Q2,Car loans,0,0,0
+BPI France,2024_Q2,Mortgages,0,0,0
+BPI France,2024_Q2,Renovation loans,0,0,0
+BPI France,2024_Q4,Mortgages,0,0,0
+BPI France,2024_Q4,Renovation loans,0,0,0
+BPI France,2024_Q4,Car loans,0,0,0
+BPI France,2023_Q4,Mortgages,0,0,0
+BPI France,2023_Q4,Renovation loans,0,0,0
+BPI France,2023_Q4,Car loans,0,0,0
+CaixaBank,2024_Q2,Car loans,5003,3629,0
+CaixaBank,2024_Q2,Mortgages,137274,137274,0
+CaixaBank,2024_Q2,Renovation loans,6710,6710,0
+CaixaBank,2024_Q4,Mortgages,137043,137043,7471
+CaixaBank,2024_Q4,Renovation loans,6442,6442,0
+CaixaBank,2024_Q4,Car loans,5523,5523,0
+CaixaBank,2023_Q4,Mortgages,138530,138530,0
+CaixaBank,2023_Q4,Renovation loans,6976,6976,0
+CaixaBank,2023_Q4,Car loans,5007,2878,0
+CGD,2024_Q2,Car loans,"6,43","6,31","0,68"
+CGD,2024_Q2,Mortgages,27586,27586,"1258,18"
+CGD,2024_Q2,Renovation loans,"488,9","488,82",17
+CGD,2024_Q4,Mortgages,28778,28778,2160
+CGD,2024_Q4,Renovation loans,496,496,0
+CGD,2024_Q4,Car loans,9,9,0
+CGD,2023_Q4,Mortgages,27419,27419,1289
+CGD,2023_Q4,Renovation loans,491,491,0
+CGD,2023_Q4,Car loans,5,5,0
+Commerzbank,2024_Q2,Car loans,370,321,0
+Commerzbank,2024_Q2,Mortgages,107952,104829,6383
+Commerzbank,2024_Q2,Renovation loans,3684,3684,0
+Commerzbank,2024_Q4,Mortgages,109425,106293,7760
+Commerzbank,2024_Q4,Renovation loans,3628,3628,0
+Commerzbank,2024_Q4,Car loans,337,294,0
+Commerzbank,2023_Q4,Mortgages,106920,103857,4673
+Commerzbank,2023_Q4,Renovation loans,3758,3758,0
+Commerzbank,2023_Q4,Car loans,394,98,0
+Crédit Agricole,2024_Q2,Car loans,28912,14476,0
+Crédit Agricole,2024_Q2,Mortgages,573125,477018,52971
+Crédit Agricole,2024_Q2,Renovation loans,3680,3673,0
+Crédit Agricole,2024_Q4,Mortgages,107347,106468,11425
+Crédit Agricole,2024_Q4,Renovation loans,3091,3091,0
+Crédit Agricole,2024_Q4,Car loans,23779,15671,0
+Crédit Agricole,2023_Q4,Mortgages,116922,108764,10393
+Crédit Agricole,2023_Q4,Renovation loans,1759,1553,0
+Crédit Agricole,2023_Q4,Car loans,23026,0,0
+Crédit Mutuel,2024_Q2,Car loans,4639,1832,0
+Crédit Mutuel,2024_Q2,Mortgages,188118,188118,26504
+Crédit Mutuel,2024_Q2,Renovation loans,1456,1456,0
+Crédit Mutuel,2024_Q4,Mortgages,187703,187703,30739
+Crédit Mutuel,2024_Q4,Renovation loans,1458,1458,0
+Crédit Mutuel,2024_Q4,Car loans,5016,4777,0
+Crédit Mutuel,2023_Q4,Mortgages,190657,190657,30352
+Crédit Mutuel,2023_Q4,Renovation loans,1426,1426,0
+Crédit Mutuel,2023_Q4,Car loans,4714,1696,0
+Deutsche_Bank,2024_Q2,Car loans,3272,3272,0
+Deutsche_Bank,2024_Q2,Mortgages,160002,160002,6545
+Deutsche_Bank,2024_Q2,Renovation loans,2806,2806,0
+Deutsche_Bank,2024_Q4,Mortgages,159075,159071,4970
+Deutsche_Bank,2024_Q4,Renovation loans,2948,2948,0
+Deutsche_Bank,2024_Q4,Car loans,3478,3478,0
+Deutsche_Bank,2023_Q4,Mortgages,161427,161427,6606
+Deutsche_Bank,2023_Q4,Renovation loans,2562,2562,0
+Deutsche_Bank,2023_Q4,Car loans,2978,2978,0
+DZ,2024_Q2,Car loans,0,0,0
+DZ,2024_Q2,Mortgages,72091,71018,270
+DZ,2024_Q2,Renovation loans,11812,11439,1
+DZ,2024_Q4,Mortgages,73055,71936,326
+DZ,2024_Q4,Renovation loans,12223,11856,24
+DZ,2024_Q4,Car loans,0,0,0
+DZ,2023_Q4,Mortgages,72061,71287,141
+DZ,2023_Q4,Renovation loans,11338,11337,0
+DZ,2023_Q4,Car loans,0,0,0
+Erste,2024_Q2,Car loans,151,151,0
+Erste,2024_Q2,Mortgages,68926,64897,0
+Erste,2024_Q2,Renovation loans,2655,2655,0
+Erste,2024_Q4,Mortgages,71036,67281,0
+Erste,2024_Q4,Renovation loans,3232,3232,0
+Erste,2024_Q4,Car loans,177,0,0
+Erste,2023_Q4,Mortgages,69012,64975,0
+Erste,2023_Q4,Renovation loans,2643,2643,0
+Erste,2023_Q4,Car loans,126,126,0
+Eurobank,2024_Q2,Car loans,382,382,4
+Eurobank,2024_Q2,Mortgages,9070,9070,14
+Eurobank,2024_Q2,Renovation loans,26,26,0
+Eurobank,2024_Q4,Mortgages,12316,12316,22
+Eurobank,2024_Q4,Renovation loans,2115,2115,0
+Eurobank,2024_Q4,Car loans,546,546,0
+Eurobank,2023_Q4,Mortgages,9162,9162,0
+Eurobank,2023_Q4,Renovation loans,36,36,36
+Eurobank,2023_Q4,Car loans,392,392,0
+HSBC,2024_Q2,Car loans,20,13,0
+HSBC,2024_Q2,Mortgages,9537,9537,0
+HSBC,2024_Q2,Renovation loans,2,2,0
+HSBC,2024_Q4,Mortgages,9111,9111,1
+HSBC,2024_Q4,Renovation loans,3,3,0
+HSBC,2024_Q4,Car loans,20,15,0
+HSBC,2023_Q4,Mortgages,9776,0,0
+HSBC,2023_Q4,Renovation loans,2,0,0
+HSBC,2023_Q4,Car loans,21,0,0
+Iccrea,2024_Q2,Car loans,0,0,0
+Iccrea,2024_Q2,Mortgages,25438,25438,1380
+Iccrea,2024_Q2,Renovation loans,0,0,0
+Iccrea,2024_Q4,Mortgages,,,0
+Iccrea,2024_Q4,Renovation loans,,,0
+Iccrea,2024_Q4,Car loans,,,0
+Iccrea,2023_Q4,Mortgages,24898,24898,1169
+Iccrea,2023_Q4,Renovation loans,0,0,0
+Iccrea,2023_Q4,Car loans,0,0,0
+ING,2024_Q2,Car loans,0,0,0
+ING,2024_Q2,Mortgages,339252,339252,53123
+ING,2024_Q2,Renovation loans,0,0,0
+ING,2024_Q4,Mortgages,348580,348580,55195
+ING,2024_Q4,Renovation loans,0,0,0
+ING,2024_Q4,Car loans,0,0,0
+ING,2023_Q4,Mortgages,329617,329617,52728
+ING,2023_Q4,Renovation loans,0,0,0
+ING,2023_Q4,Car loans,0,0,0
+KBC,2024_Q2,Car loans,792,792,0
+KBC,2024_Q2,Mortgages,76384,76384,1
+KBC,2024_Q2,Renovation loans,4570,4570,0
+KBC,2024_Q4,Mortgages,77994,77994,0
+KBC,2024_Q4,Renovation loans,4473,4473,0
+KBC,2024_Q4,Car loans,888,888,0
+KBC,2023_Q4,Mortgages,75607,75607,1
+KBC,2023_Q4,Renovation loans,4627,4627,0
+KBC,2023_Q4,Car loans,609,609,0
+Landesbank Hessen-Thüringen,2024_Q2,Car loans,0,0,0
+Landesbank Hessen-Thüringen,2024_Q2,Mortgages,6762,6614,49
+Landesbank Hessen-Thüringen,2024_Q2,Renovation loans,7328,7066,0
+Landesbank Hessen-Thüringen,2024_Q4,Mortgages,6697,6557,123
+Landesbank Hessen-Thüringen,2024_Q4,Renovation loans,7205,6952,128
+Landesbank Hessen-Thüringen,2024_Q4,Car loans,0,0,0
+Landesbank Hessen-Thüringen,2023_Q4,Mortgages,6718,6559,49
+Landesbank Hessen-Thüringen,2023_Q4,Renovation loans,7262,6985,49
+Landesbank Hessen-Thüringen,2023_Q4,Car loans,0,0,0
+LBBW,2024_Q2,Car loans,453,28,0
+LBBW,2024_Q2,Mortgages,7409,7085,17
+LBBW,2024_Q2,Renovation loans,19,6,0
+LBBW,2024_Q4,Mortgages,7274,7001,248
+LBBW,2024_Q4,Renovation loans,22,22,0
+LBBW,2024_Q4,Car loans,437,369,0
+LBBW,2023_Q4,Mortgages,7527,7044,254
+LBBW,2023_Q4,Renovation loans,172,154,0
+LBBW,2023_Q4,Car loans,413,19,0
+Monte dei Paschi,2024_Q2,Car loans,0,0,0
+Monte dei Paschi,2024_Q2,Mortgages,30200,30200,577
+Monte dei Paschi,2024_Q2,Renovation loans,0,0,0
+Monte dei Paschi,2024_Q4,Mortgages,30354,30354,867
+Monte dei Paschi,2024_Q4,Renovation loans,0,0,0
+Monte dei Paschi,2024_Q4,Car loans,0,0,0
+Monte dei Paschi,2023_Q4,Mortgages,30310,30310,415
+Monte dei Paschi,2023_Q4,Renovation loans,0,0,0
+Monte dei Paschi,2023_Q4,Car loans,0,0,0
+NBG,2024_Q2,Car loans,128,128,0
+NBG,2024_Q2,Mortgages,6078,5756,17
+NBG,2024_Q2,Renovation loans,1087,1087,0
+NBG,2024_Q4,Mortgages,6862,6426,25
+NBG,2024_Q4,Renovation loans,77,77,0
+NBG,2024_Q4,Car loans,153,153,0
+NBG,2023_Q4,Mortgages,6066,5668,14
+NBG,2023_Q4,Renovation loans,1020,1020,0
+NBG,2023_Q4,Car loans,100,100,0
+Nordea,2024_Q2,Car loans,3914,2523,0
+Nordea,2024_Q2,Mortgages,157757,136768,6328
+Nordea,2024_Q2,Renovation loans,107,107,0
+Nordea,2024_Q4,Mortgages,169547,153801,13708
+Nordea,2024_Q4,Renovation loans,117,117,0
+Nordea,2024_Q4,Car loans,3912,3192,0
+Nordea,2023_Q4,Mortgages,163470,146913,6557
+Nordea,2023_Q4,Renovation loans,97,97,0
+Nordea,2023_Q4,Car loans,5616,3748,0
+NordLB,2024_Q2,Car loans,4,4,0
+NordLB,2024_Q2,Mortgages,3131,3131,0
+NordLB,2024_Q2,Renovation loans,0,0,0
+NordLB,2024_Q4,Mortgages,3241,3241,0
+NordLB,2024_Q4,Renovation loans,0,0,0
+NordLB,2024_Q4,Car loans,1,1,0
+NordLB,2023_Q4,Mortgages,2865,2865,0
+NordLB,2023_Q4,Renovation loans,0,0,0
+NordLB,2023_Q4,Car loans,5,5,0
+Nova Ljubljanska banka,2024_Q2,Car loans,0,0,0
+Nova Ljubljanska banka,2024_Q2,Mortgages,3356,3356,84
+Nova Ljubljanska banka,2024_Q2,Renovation loans,0,0,0
+Nova Ljubljanska banka,2024_Q4,Mortgages,3717,3717,98
+Nova Ljubljanska banka,2024_Q4,Renovation loans,0,0,0
+Nova Ljubljanska banka,2024_Q4,Car loans,132,1,1
+Nova Ljubljanska banka,2023_Q4,Mortgages,3168,3168,84
+Nova Ljubljanska banka,2023_Q4,Renovation loans,0,0,0
+Nova Ljubljanska banka,2023_Q4,Car loans,190,0,0
+OP,2024_Q2,Car loans,2384,2156,0
+OP,2024_Q2,Mortgages,44142,42479,5881
+OP,2024_Q2,Renovation loans,2172,1953,0
+OP,2024_Q4,Mortgages,44478,42129,6062
+OP,2024_Q4,Renovation loans,2105,1859,0
+OP,2024_Q4,Car loans,2674,2421,0
+OP,2023_Q4,Mortgages,44509,42696,5567
+OP,2023_Q4,Renovation loans,2248,2032,0
+OP,2023_Q4,Car loans,2019,1816,0
+OTP,2024_Q2,Car loans,1488,471,11
+OTP,2024_Q2,Mortgages,13337,9604,0
+OTP,2024_Q2,Renovation loans,511,361,0
+OTP,2024_Q4,Mortgages,14666,8345,0
+OTP,2024_Q4,Renovation loans,311,310,0
+OTP,2024_Q4,Car loans,1814,666,0
+OTP,2023_Q4,Mortgages,,,0
+OTP,2023_Q4,Renovation loans,,,0
+OTP,2023_Q4,Car loans,,,0
+Piraeus,2024_Q2,Car loans,278,181,0
+Piraeus,2024_Q2,Mortgages,5550,5231,54
+Piraeus,2024_Q2,Renovation loans,623,623,55
+Piraeus,2024_Q4,Mortgages,5434,5141,66
+Piraeus,2024_Q4,Renovation loans,592,592,51
+Piraeus,2024_Q4,Car loans,315,208,0
+Piraeus,2023_Q4,Mortgages,5555,5224,38
+Piraeus,2023_Q4,Renovation loans,653,653,58
+Piraeus,2023_Q4,Car loans,233,150,0
+Rabobank,2024_Q2,Car loans,0,0,0
+Rabobank,2024_Q2,Mortgages,193047,193047,21473
+Rabobank,2024_Q2,Renovation loans,0,0,0
+Rabobank,2024_Q4,Mortgages,194638,194638,23746
+Rabobank,2024_Q4,Renovation loans,0,0,0
+Rabobank,2024_Q4,Car loans,0,0,0
+Rabobank,2023_Q4,Mortgages,192809,192809,20419
+Rabobank,2023_Q4,Renovation loans,0,0,0
+Rabobank,2023_Q4,Car loans,0,0,0
+Raiffeisen,2024_Q2,Car loans,172,6,0
+Raiffeisen,2024_Q2,Mortgages,26957,26635,170
+Raiffeisen,2024_Q2,Renovation loans,0,0,0
+Raiffeisen,2024_Q4,Mortgages,27240,27056,41
+Raiffeisen,2024_Q4,Renovation loans,0,0,0
+Raiffeisen,2024_Q4,Car loans,199,14,0
+Raiffeisen,2023_Q4,Mortgages,27282,26871,159
+Raiffeisen,2023_Q4,Renovation loans,0,0,0
+Raiffeisen,2023_Q4,Car loans,136,2,0
+Sanpaolo,2024_Q2,Car loans,152,0,0
+Sanpaolo,2024_Q2,Mortgages,131463,131463,12942
+Sanpaolo,2024_Q2,Renovation loans,2311,2311,0
+Sanpaolo,2024_Q4,Mortgages,132742,132742,13615
+Sanpaolo,2024_Q4,Renovation loans,2329,2329,0
+Sanpaolo,2024_Q4,Car loans,171,0,0
+Sanpaolo,2023_Q4,Mortgages,132942,132942,9923
+Sanpaolo,2023_Q4,Renovation loans,168,168,0
+Sanpaolo,2023_Q4,Car loans,144,0,0
+Santander,2024_Q2,Car loans,93511,93511,6578
+Santander,2024_Q2,Mortgages,364758,334033,22953
+Santander,2024_Q2,Renovation loans,528,528,0
+Santander,2024_Q4,Mortgages,362813,331277,28137
+Santander,2024_Q4,Renovation loans,1189,1189,0
+Santander,2024_Q4,Car loans,96477,96477,8832
+Santander,2023_Q4,Mortgages,366626,356979,22545
+Santander,2023_Q4,Renovation loans,528,528,0
+Santander,2023_Q4,Car loans,89820,89820,6569
+Société Générale,2024_Q2,Car loans,5827,5827,17
+Société Générale,2024_Q2,Mortgages,131017,131017,8389
+Société Générale,2024_Q2,Renovation loans,2302,2302,0
+Société Générale,2024_Q4,Mortgages,125546,125546,9714
+Société Générale,2024_Q4,Renovation loans,2054,2054,0
+Société Générale,2024_Q4,Car loans,2107,2107,664
+Société Générale,2023_Q4,Mortgages,42321,42321,1339
+Société Générale,2023_Q4,Renovation loans,2251,2251,0
+Société Générale,2023_Q4,Car loans,2434,2434,16
+Unicredit,2024_Q2,Car loans,528,528,10
+Unicredit,2024_Q2,Mortgages,88089,86952,2551
+Unicredit,2024_Q2,Renovation loans,2434,2380,10
+Unicredit,2024_Q4,Mortgages,94820,92040,2791
+Unicredit,2024_Q4,Renovation loans,2247,2195,0
+Unicredit,2024_Q4,Car loans,406,395,14
+Unicredit,2023_Q4,Mortgages,90971,89697,3317
+Unicredit,2023_Q4,Renovation loans,231,231,0
+Unicredit,2023_Q4,Car loans,649,649,0
+Volkswagen,2024_Q2,Car loans,19435,19435,81
+Volkswagen,2024_Q2,Mortgages,0,0,0
+Volkswagen,2024_Q2,Renovation loans,0,0,0
+Volkswagen,2024_Q4,Mortgages,17,17,0
+Volkswagen,2024_Q4,Renovation loans,0,0,0
+Volkswagen,2024_Q4,Car loans,28752,25821,371
+Volkswagen,2023_Q4,Mortgages,0,0,0
+Volkswagen,2023_Q4,Renovation loans,0,0,0
+Volkswagen,2023_Q4,Car loans,0,0,0
