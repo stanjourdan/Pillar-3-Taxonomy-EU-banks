@@ -19,22 +19,20 @@ If you use this work, please reference it:
 
 Jourdan, S. (2025) In everyone’s interest: How the ECB can  support the energy transition with green interest rates. WWF-EU. Available at: https://wwfeu.awsassets.panda.org/downloads/in-everyones-interest-december-2025.pdf
 	
-## Methodological note	
+## Key Variables
 	
-Key Variables	
-	
-Bank name   :   Official long name as referend to in SSM list
-Bank_code   :   Shortened name for convenience
-LEI_code    :   Legal Entity Identifier (LEI)
-Template_column :   column number as specified under EBA template for ESG Disclosure
-Sector_name	NACE    :   sector name as in NACE v2.1
-Excluded_PAB    :   Of which exposures towards companies excluded from EU Paris-aligned Benchmarks
-GHG_Emissions   :   Total GHG financed emissions (scope 1, scope 2 and scope 3 emissions of the counterparty) (in tons of CO2 equivalent)
-Avg_Maturity    :   average maturity
-Asset_class :   Category of asset (only available for exposures to households)
-Taxonomy_Eligible   :   Eligible to the EU Taxonomy but not necessarily alligned with technical screening criteria
-Taxonomy_aligned    :   Assets aligned with the EU Taxonomy regulation (=environmentally sustainable)
-Gross_carrying  :   gross carrying amount
+- Bank name   :   Official long name as referend to in SSM list
+- Bank_code   :   Shortened name for convenience
+- LEI_code    :   Legal Entity Identifier (LEI)
+- Template_column :   column number as specified under EBA template for ESG Disclosure
+- Sector_name	NACE    :   sector name as in NACE v2.1
+- Excluded_PAB    :   Of which exposures towards companies excluded from EU Paris-aligned Benchmarks
+- GHG_Emissions   :   Total GHG financed emissions (scope 1, scope 2 and scope 3 emissions of the counterparty) (in tons of CO2 equivalent)
+- Avg_Maturity    :   average maturity
+- Asset_class :   Category of asset (only available for exposures to households)
+- Taxonomy_Eligible   :   Eligible to the EU Taxonomy but not necessarily alligned with technical screening criteria
+- Taxonomy_aligned    :   Assets aligned with the EU Taxonomy regulation (=environmentally sustainable)
+- Gross_carrying  :   gross carrying amount
 
 
 ## Contact  
